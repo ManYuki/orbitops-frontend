@@ -19,3 +19,7 @@ npm-debug.log*
 # Editor configuration
 .vscode/
 .idea/
+
+# Test generated output directories
+playwright-report/
+test-results/

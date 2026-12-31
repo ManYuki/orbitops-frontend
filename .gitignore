@@ -19,3 +19,8 @@ npm-debug.log*
 # Editor configuration
 .vscode/
 .idea/
+
+# Playwright
+playwright-report/
+test-results/
+playwright/.cache/
